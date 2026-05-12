@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bullhorn Test Site</title>
+    <script type="text/javascript">
+        window.hfAccountId = "c1489466-2c82-4580-9022-2b3ca0500d83";
+        window.hfDomain = "https://api.herefish.com";
+        (function() {
+            var hf = document.createElement('script'); hf.type = 'text/javascript'; hf.async = true;
+            hf.src = window.hfDomain + '/scripts/hf.js';
+            var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(hf, s);
+        })();
+    </script>
+</head>
+<body>
+    <h1>Bullhorn Automation Test Page</h1>
+    <p>The tracking script is currently loaded in the head.</p>
+</body>
+</html>
